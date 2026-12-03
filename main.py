@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Cutest Kitten Picture Showdown: write the chosen picture to /output/entry.png.
 
-The picture is a fluffy cream kitten whose face fills the frame in warm
-golden light, gazing up cross-eyed at a small orange butterfly that has
-landed on its nose, between two huge amber eyes.
+The picture is a fluffy cream kitten whose face fills the frame, looking
+straight at the viewer with huge amber eyes and a tiny blep, waving one
+paw with pink pads while a red ladybug sits on its forehead like a hat.
 
 Stdlib only, no network, deterministic: the picture bytes are a literal
 asset in this repository (kitten.jpg, a 1024x1024 JPEG), copied byte for

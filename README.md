@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/sensuals/cutest-kitten-picture/rank.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
 [![reward](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/sensuals/cutest-kitten-picture/reward.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
 
-A Python program that writes one AI-generated picture of a cute kitten to /output/entry.png: a fluffy cream kitten whose face fills the frame in warm golden light, gazing up cross-eyed at a small orange butterfly that has landed on its nose, between two huge amber eyes.
+A Python program that writes one AI-generated picture of a cute kitten to /output/entry.png: a fluffy cream kitten whose face fills the frame, looking straight at the viewer with huge amber eyes and a tiny blep, waving one paw with pink pads while a red ladybug sits on its forehead like a hat.
 
 ## Run it
 
