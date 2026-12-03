@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Cutest Kitten Picture Showdown: write the chosen picture to /output/entry.png.
 
-The picture is a tiny grey tabby kitten in warm golden light, holding one
-paw up beside its cheek with a bright red ladybug standing on the paw,
-gazing up at the ladybug with huge green eyes full of wonder.
+The picture is a fluffy cream kitten whose face fills the frame in warm
+golden light, gazing up cross-eyed at a small orange butterfly that has
+landed on its nose, between two huge amber eyes.
 
 Stdlib only, no network, deterministic: the picture bytes are a literal
 asset in this repository (kitten.jpg, a 1024x1024 JPEG), copied byte for
